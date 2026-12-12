@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "type": "step_start",
+      "sessionID": "demo-session"
+    },
+    {
+      "type": "text",
+      "sessionID": "demo-session",
+      "part": {
+        "text": "Example summary."
+      }
+    },
+    {
+      "type": "step_finish",
+      "sessionID": "demo-session",
+      "part": {
+        "reason": "stop"
+      }
+    }
+  ]
+}

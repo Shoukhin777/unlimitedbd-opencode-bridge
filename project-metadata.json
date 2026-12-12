@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-opencode-bridge",
+  "title": "UnlimitedBD OpenCode Bridge",
+  "summary": "Summarize OpenCode JSON-line run event streams into session status, event counts and bounded text without executing an agent or replaying tool events.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Array of OpenCode event objects or a bounded local JSONL export.",
+    "outputs": "Session IDs, event-type counts, text events and explicit error indicators.",
+    "limitations": "Read-only event adapter. Event schema can vary by OpenCode version. Unknown event types counted, never executed. No agent subprocess, command replay or tool calls. Text may be sensitive."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "opencode",
+    "coding-agent",
+    "jsonl",
+    "developer-tools",
+    "audit",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Opencode",
+    "#CodingAgent",
+    "#Jsonl",
+    "#DeveloperTools",
+    "#Audit",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Summarize OpenCode JSON-line run event streams into session status, event counts and bounded text without executing an agent or replaying tool events. Inputs: Array of OpenCode event objects or a bounded local JSONL export. Outputs: Session IDs, event-type counts, text events and explicit error indicators. Limits: Read-only event adapter. Event schema can vary by OpenCode version. Unknown event types counted, never executed. No agent subprocess, command replay or tool calls. Text may be sensitive.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
